@@ -1,0 +1,67 @@
+
+# Change Log for changelog
+
+
+# [0.1.0.6](https://github.com/davidsowerby/changelog/tree/0.1.0.6) (2016-11-29)
+
+## Summary
+
+- Fix [4](https://github.com/davidsowerby/changelog/issues/4) Documentation added
+
+
+## Issues closed
+
+### Documentation
+- [4](https://github.com/davidsowerby/changelog/issues/4) Add user documentation
+ 
+
+
+## Detail
+
+Fix [4](https://github.com/davidsowerby/changelog/issues/4) Documentation added
+
+Git clean removed from test as this will always fail until changes committed
+Tests corrected for earlier changes to configuration
+
+
+---
+---
+
+# [0.1.0.5](https://github.com/davidsowerby/changelog/tree/0.1.0.5) (2016-11-28)
+
+## Summary
+
+- Test modified to look at Git status
+- First functional commit
+- VersionHistoryBuilder and VersionRecord fully functional and tested
+- Initial commit
+
+
+## Issues closed
+   None
+
+## Detail
+
+Test modified to look at Git status
+
+Trying to get Git to ignore content of .idea folder
+
+
+---
+
+First functional commit
+
+Core functionality working after redesign, and conversion to Kotlin
+
+
+---
+
+VersionHistoryBuilder and VersionRecord fully functional and tested
+
+
+---
+
+Initial commit
+
+---
+---
