@@ -2,12 +2,10 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2016-11-29)
+# [0.1.0.6](https://github.com/davidsowerby/changelog/tree/0.1.0.6) (2016-11-29)
 
 ## Summary
 
-- Fixup
-- Fixup
 - Fix [4](https://github.com/davidsowerby/changelog/issues/4) Documentation added
 
 
@@ -20,17 +18,10 @@
 
 ## Detail
 
-Fixup
-
-
----
-
-Fixup
-
-
----
-
 Fix [4](https://github.com/davidsowerby/changelog/issues/4) Documentation added
+
+Git clean removed from test as this will always fail until changes committed
+Tests corrected for earlier changes to configuration
 
 
 ---
