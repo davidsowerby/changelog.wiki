@@ -6,6 +6,8 @@
 
 ## Summary
 
+- Fixup
+- Fixup
 - Fix [4](https://github.com/davidsowerby/changelog/issues/4) Documentation added
 
 
@@ -17,6 +19,16 @@
 
 
 ## Detail
+
+Fixup
+
+
+---
+
+Fixup
+
+
+---
 
 Fix [4](https://github.com/davidsowerby/changelog/issues/4) Documentation added
 
