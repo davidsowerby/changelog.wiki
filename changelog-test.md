@@ -2,6 +2,30 @@
 # Change Log for changelog
 
 
+# [0.2.0.7](https://github.com/davidsowerby/changelog/tree/0.2.0.7) (2016-11-29)
+
+## Summary
+
+- Fix [5](https://github.com/davidsowerby/changelog/issues/5) current build tag name is a property
+
+
+## Issues closed
+
+### Enhancements
+- [5](https://github.com/davidsowerby/changelog/issues/5) Make 'current build' configurable
+ 
+
+
+## Detail
+
+Fix [5](https://github.com/davidsowerby/changelog/issues/5) current build tag name is a property
+
+`currentBuildTagName`
+
+
+---
+---
+
 # [0.1.0.6](https://github.com/davidsowerby/changelog/tree/0.1.0.6) (2016-11-29)
 
 ## Summary
