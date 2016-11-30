@@ -2,14 +2,19 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2016-11-30)
+# [0.3.0.9](https://github.com/davidsowerby/changelog/tree/0.3.0.9) (2016-11-30)
 
 ## Summary
 
+- Fix [6](https://github.com/davidsowerby/changelog/issues/6) ChangeLogFactory added
 - Fix [9](https://github.com/davidsowerby/changelog/issues/9) Tidied up documentation
 
 
 ## Issues closed
+
+### Tasks
+- [6](https://github.com/davidsowerby/changelog/issues/6) Factory for non-Guice use
+ 
 
 ### Documentation
 - [9](https://github.com/davidsowerby/changelog/issues/9) Layout of configuration example
@@ -17,6 +22,13 @@
 
 
 ## Detail
+
+Fix [6](https://github.com/davidsowerby/changelog/issues/6) ChangeLogFactory added
+
+`ChangeLogFactory.getInstance()` to enable instantiation without Guice
+
+
+---
 
 Fix [9](https://github.com/davidsowerby/changelog/issues/9) Tidied up documentation
 
