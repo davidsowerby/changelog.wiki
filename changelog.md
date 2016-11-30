@@ -2,6 +2,28 @@
 # Change Log for changelog
 
 
+# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2016-11-30)
+
+## Summary
+
+- Fix [9](https://github.com/davidsowerby/changelog/issues/9) Tidied up documentation
+
+
+## Issues closed
+
+### Documentation
+- [9](https://github.com/davidsowerby/changelog/issues/9) Layout of configuration example
+ 
+
+
+## Detail
+
+Fix [9](https://github.com/davidsowerby/changelog/issues/9) Tidied up documentation
+
+
+---
+---
+
 # [0.2.0.7](https://github.com/davidsowerby/changelog/tree/0.2.0.7) (2016-11-29)
 
 ## Summary
