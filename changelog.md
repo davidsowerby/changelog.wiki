@@ -2,6 +2,34 @@
 # Change Log for changelog
 
 
+# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2016-12-10)
+
+## Summary
+
+- Documentation corrections
+- Fix [10](https://github.com/davidsowerby/changelog/issues/10) Docs explain API Keys
+
+
+## Issues closed
+
+### Documentation
+- [10](https://github.com/davidsowerby/changelog/issues/10) Explain location of API keys
+ 
+
+
+## Detail
+
+Documentation corrections
+
+
+---
+
+Fix [10](https://github.com/davidsowerby/changelog/issues/10) Docs explain API Keys
+
+
+---
+---
+
 # [0.3.0.9](https://github.com/davidsowerby/changelog/tree/0.3.0.9) (2016-11-30)
 
 ## Summary
