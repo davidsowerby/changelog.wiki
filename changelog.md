@@ -2,10 +2,29 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2016-12-10)
+# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2016-12-24)
 
 ## Summary
 
+- Publishing config added to build,gradle
+
+
+## Issues closed
+   None
+
+## Detail
+
+Publishing config added to build,gradle
+
+
+---
+---
+
+# [0.3.1.11](https://github.com/davidsowerby/changelog/tree/0.3.1.11) (2016-12-24)
+
+## Summary
+
+- updated to latest version of GitPlus - tests modified for GitPlus API changes
 - Documentation corrections
 - Fix [10](https://github.com/davidsowerby/changelog/issues/10) Docs explain API Keys
 
@@ -18,6 +37,13 @@
 
 
 ## Detail
+
+updated to latest version of GitPlus - tests modified for GitPlus API changes
+automatically make wiki active if output target is the wiki
+kotlin version updated
+
+
+---
 
 Documentation corrections
 
