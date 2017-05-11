@@ -6,6 +6,9 @@
 
 ## Summary
 
+- cleaned gitignore
+- Kotlin updated to 1.1.2-2
+- ChangeLog has configuration as var, not val.  ChangeLogConfiguration is data class
 - Updated Kotlin, cleaned up .gitignore
 
 
@@ -13,6 +16,21 @@
    None
 
 ## Detail
+
+cleaned gitignore
+
+
+---
+
+Kotlin updated to 1.1.2-2
+
+
+---
+
+ChangeLog has configuration as var, not val.  ChangeLogConfiguration is data class
+
+
+---
 
 Updated Kotlin, cleaned up .gitignore
 
