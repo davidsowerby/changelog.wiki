@@ -2,7 +2,7 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2016-12-24)
+# [0.3.1.12](https://github.com/davidsowerby/changelog/tree/0.3.1.12) (2016-12-30)
 
 ## Summary
 
