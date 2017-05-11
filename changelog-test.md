@@ -2,6 +2,24 @@
 # Change Log for changelog
 
 
+# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2017-05-11)
+
+## Summary
+
+- Updated Kotlin, cleaned up .gitignore
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated Kotlin, cleaned up .gitignore
+
+
+---
+---
+
 # [0.3.1.12](https://github.com/davidsowerby/changelog/tree/0.3.1.12) (2016-12-30)
 
 ## Summary
