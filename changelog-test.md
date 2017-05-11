@@ -6,6 +6,8 @@
 
 ## Summary
 
+- lateinit properties in ChangeLogConfiguration replaced with default values
+- GitPlus to 0.24.0.75
 - cleaned gitignore
 - Kotlin updated to 1.1.2-2
 - ChangeLog has configuration as var, not val.  ChangeLogConfiguration is data class
@@ -16,6 +18,16 @@
    None
 
 ## Detail
+
+lateinit properties in ChangeLogConfiguration replaced with default values
+
+
+---
+
+GitPlus to 0.24.0.75
+
+
+---
 
 cleaned gitignore
 
