@@ -2,11 +2,13 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2017-05-11)
+# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2017-05-12)
 
 ## Summary
 
-- lateinit properties in ChangeLogConfiguration replaced with default values
+- Fix [16](https://github.com/davidsowerby/changelog/issues/16) @JsonIgnore on object properties within configuration
+- Update GitPlus to 0.24.1.76
+- Fix [15](https://github.com/davidsowerby/changelog/issues/15) lateinit properties in configuration replaced wtih default values
 - GitPlus to 0.24.0.75
 - cleaned gitignore
 - Kotlin updated to 1.1.2-2
@@ -15,11 +17,28 @@
 
 
 ## Issues closed
-   None
+
+### Enhancements
+- [15](https://github.com/davidsowerby/changelog/issues/15) remove lateinit properties from configuration
+- [16](https://github.com/davidsowerby/changelog/issues/16) Make configuration Jackson friendly
+ 
+
 
 ## Detail
 
-lateinit properties in ChangeLogConfiguration replaced with default values
+Fix [16](https://github.com/davidsowerby/changelog/issues/16) @JsonIgnore on object properties within configuration
+
+Kept to simply ignoring object properties.  There seems to be no value in providing object reconstruction, as only the property values are useful outside of Gradle
+
+
+---
+
+Update GitPlus to 0.24.1.76
+
+
+---
+
+Fix [15](https://github.com/davidsowerby/changelog/issues/15) lateinit properties in configuration replaced wtih default values
 
 
 ---
