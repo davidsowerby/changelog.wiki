@@ -2,10 +2,12 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2017-05-12)
+# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2017-05-15)
 
 ## Summary
 
+- Exposed configuration in ChangeLog
+- Update to uk.q3c.build:gitplus:0.24.3.78
 - Fix [16](https://github.com/davidsowerby/changelog/issues/16) @JsonIgnore on object properties within configuration
 - Update GitPlus to 0.24.1.76
 - Fix [15](https://github.com/davidsowerby/changelog/issues/15) lateinit properties in configuration replaced wtih default values
@@ -25,6 +27,16 @@
 
 
 ## Detail
+
+Exposed configuration in ChangeLog
+
+
+---
+
+Update to uk.q3c.build:gitplus:0.24.3.78
+
+
+---
 
 Fix [16](https://github.com/davidsowerby/changelog/issues/16) @JsonIgnore on object properties within configuration
 
