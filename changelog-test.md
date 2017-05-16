@@ -6,6 +6,7 @@
 
 ## Summary
 
+- Updated to uk.q3c.build:gitplus:0.24.4.79
 - Exposed configuration in ChangeLog
 - Update to uk.q3c.build:gitplus:0.24.3.78
 - Fix [16](https://github.com/davidsowerby/changelog/issues/16) @JsonIgnore on object properties within configuration
@@ -27,6 +28,11 @@
 
 
 ## Detail
+
+Updated to uk.q3c.build:gitplus:0.24.4.79
+
+
+---
 
 Exposed configuration in ChangeLog
 
