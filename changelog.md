@@ -2,10 +2,11 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/current build) (2017-05-15)
+# [current build](https://github.com/davidsowerby/changelog/tree/develop) (2017-05-16)
 
 ## Summary
 
+- reversed earlier change, made configuration a val property of ChangeLog
 - Updated to uk.q3c.build:gitplus:0.24.4.79
 - Exposed configuration in ChangeLog
 - Update to uk.q3c.build:gitplus:0.24.3.78
@@ -28,6 +29,13 @@
 
 
 ## Detail
+
+reversed earlier change, made configuration a val property of ChangeLog
+
+Kotlin does not recognise delegation correctly if it is changed after construction.  The configuration instance must therefore remain the same.  ChangeLogConfiguration.copyFrom(other) enables update from another ChangeLogConfiguration instance
+
+
+---
 
 Updated to uk.q3c.build:gitplus:0.24.4.79
 
