@@ -2,10 +2,11 @@
 # Change Log for changelog
 
 
-# [current build](https://github.com/davidsowerby/changelog/tree/develop) (2017-05-16)
+    # [0.4.5.25](https://github.com/davidsowerby/changelog/tree/0.4.5.25) (2017-05-16)
 
 ## Summary
 
+- Fix [17](https://github.com/davidsowerby/changelog/issues/17) Current build references the branch
 - reversed earlier change, made configuration a val property of ChangeLog
 - Updated to uk.q3c.build:gitplus:0.24.4.79
 - Exposed configuration in ChangeLog
@@ -22,6 +23,10 @@
 
 ## Issues closed
 
+### Fixes
+- [17](https://github.com/davidsowerby/changelog/issues/17) Current build displays incorrectly
+ 
+
 ### Enhancements
 - [15](https://github.com/davidsowerby/changelog/issues/15) remove lateinit properties from configuration
 - [16](https://github.com/davidsowerby/changelog/issues/16) Make configuration Jackson friendly
@@ -29,6 +34,11 @@
 
 
 ## Detail
+
+Fix [17](https://github.com/davidsowerby/changelog/issues/17) Current build references the branch
+
+
+---
 
 reversed earlier change, made configuration a val property of ChangeLog
 
@@ -95,7 +105,7 @@ Updated Kotlin, cleaned up .gitignore
 ---
 ---
 
-# [0.3.1.12](https://github.com/davidsowerby/changelog/tree/0.3.1.12) (2016-12-30)
+    # [0.3.1.12](https://github.com/davidsowerby/changelog/tree/0.3.1.12) (2016-12-30)
 
 ## Summary
 
@@ -113,7 +123,7 @@ Publishing config added to build,gradle
 ---
 ---
 
-# [0.3.1.11](https://github.com/davidsowerby/changelog/tree/0.3.1.11) (2016-12-24)
+    # [0.3.1.11](https://github.com/davidsowerby/changelog/tree/0.3.1.11) (2016-12-24)
 
 ## Summary
 
@@ -149,7 +159,7 @@ Fix [10](https://github.com/davidsowerby/changelog/issues/10) Docs explain API K
 ---
 ---
 
-# [0.3.0.9](https://github.com/davidsowerby/changelog/tree/0.3.0.9) (2016-11-30)
+    # [0.3.0.9](https://github.com/davidsowerby/changelog/tree/0.3.0.9) (2016-11-30)
 
 ## Summary
 
@@ -183,7 +193,7 @@ Fix [9](https://github.com/davidsowerby/changelog/issues/9) Tidied up documentat
 ---
 ---
 
-# [0.2.0.7](https://github.com/davidsowerby/changelog/tree/0.2.0.7) (2016-11-29)
+    # [0.2.0.7](https://github.com/davidsowerby/changelog/tree/0.2.0.7) (2016-11-29)
 
 ## Summary
 
@@ -207,7 +217,7 @@ Fix [5](https://github.com/davidsowerby/changelog/issues/5) current build tag na
 ---
 ---
 
-# [0.1.0.6](https://github.com/davidsowerby/changelog/tree/0.1.0.6) (2016-11-29)
+    # [0.1.0.6](https://github.com/davidsowerby/changelog/tree/0.1.0.6) (2016-11-29)
 
 ## Summary
 
@@ -232,7 +242,7 @@ Tests corrected for earlier changes to configuration
 ---
 ---
 
-# [0.1.0.5](https://github.com/davidsowerby/changelog/tree/0.1.0.5) (2016-11-28)
+    # [0.1.0.5](https://github.com/davidsowerby/changelog/tree/0.1.0.5) (2016-11-28)
 
 ## Summary
 
