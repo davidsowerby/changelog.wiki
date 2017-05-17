@@ -2,6 +2,24 @@
 # Change Log for changelog
 
 
+# [current build](https://github.com/davidsowerby/changelog/tree/develop) (2017-05-16)
+
+## Summary
+
+- Update gitplus to 0.24.5.80
+
+
+## Issues closed
+   None
+
+## Detail
+
+Update gitplus to 0.24.5.80
+
+
+---
+---
+
 # [0.4.5.25](https://github.com/davidsowerby/changelog/tree/0.4.5.25) (2017-05-16)
 
 ## Summary
