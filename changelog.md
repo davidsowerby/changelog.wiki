@@ -2,6 +2,108 @@
 # Change Log for changelog
 
 
+# [0.4.14.34](https://github.com/davidsowerby/changelog/tree/0.4.14.34) (2017-05-24)
+
+## Summary
+
+- Updated gitPlus to 0.26.2.87
+- Updated gitPlus to 0.26.1.86
+- Updated gitPlus to 0.4.12.32
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated gitPlus to 0.26.2.87
+
+
+---
+
+Updated gitPlus to 0.26.1.86
+
+
+---
+
+Updated gitPlus to 0.4.12.32
+
+
+---
+---
+
+# [0.4.11.31](https://github.com/davidsowerby/changelog/tree/0.4.11.31) (2017-05-19)
+
+## Summary
+
+- Updated gitPlus to 0.25.0.84
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated gitPlus to 0.25.0.84
+
+
+---
+---
+
+# [0.4.10.30](https://github.com/davidsowerby/changelog/tree/0.4.10.30) (2017-05-17)
+
+## Summary
+
+- Updated uk.q3c.build:gitplus:0.24.8.83
+- Updated uk.q3c.build:gitplus:0.24.7.82
+- Additional logging, update gitPlusto uk.q3c.build:gitplus:0.24.6.81
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated uk.q3c.build:gitplus:0.24.8.83
+
+
+---
+
+Updated uk.q3c.build:gitplus:0.24.7.82
+
+
+---
+
+Additional logging, update gitPlusto uk.q3c.build:gitplus:0.24.6.81
+
+
+---
+---
+
+# [0.4.7.27](https://github.com/davidsowerby/changelog/tree/0.4.7.27) (2017-05-17)
+
+## Summary
+
+- GitPlus settings changed for generation to wiki.  Clone wiki if used, pull if clone exists
+- Update gitplus to 0.24.5.80
+
+
+## Issues closed
+   None
+
+## Detail
+
+GitPlus settings changed for generation to wiki.  Clone wiki if used, pull if clone exists
+
+
+---
+
+Update gitplus to 0.24.5.80
+
+
+---
+---
+
 # [0.4.5.25](https://github.com/davidsowerby/changelog/tree/0.4.5.25) (2017-05-16)
 
 ## Summary
