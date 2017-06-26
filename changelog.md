@@ -2,6 +2,60 @@
 # Change Log for changelog
 
 
+# [current build](https://github.com/davidsowerby/changelog/tree/develop) (2017-06-18)
+
+## Summary
+
+- Updated gitPlus to 0.27.5.0.b9f4a9a
+- Updated gitPlus to 0.27.5.0.b9f4a9a
+- Updated gitPlus to 0.27.3.0.618ec20
+- Updated gitPlus to 0.27.0.89
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated gitPlus to 0.27.5.0.b9f4a9a
+
+
+---
+
+Updated gitPlus to 0.27.5.0.b9f4a9a
+
+
+---
+
+Updated gitPlus to 0.27.3.0.618ec20
+
+
+---
+
+Updated gitPlus to 0.27.0.89
+
+
+---
+---
+
+# [0.4.15.35](https://github.com/davidsowerby/changelog/tree/0.4.15.35) (2017-05-25)
+
+## Summary
+
+- Updated gitPlus to 0.26.3.88
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated gitPlus to 0.26.3.88
+
+
+---
+---
+
 # [0.4.14.34](https://github.com/davidsowerby/changelog/tree/0.4.14.34) (2017-05-24)
 
 ## Summary
