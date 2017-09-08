@@ -2,6 +2,63 @@
 # Change Log for changelog
 
 
+# [0.5.2.0.1ec1c87](https://github.com/davidsowerby/changelog/tree/0.5.2.0.1ec1c87) (2017-07-24)
+
+## Summary
+
+- Fix [20](https://github.com/davidsowerby/changelog/issues/20) Updated GitPlus to 0.29.3.0.222ca19, which caused issue by throwing AssertionError not an exception
+- update kaytee plugin to 0.15.2.0.  Removed redundant plugins (already provided by kaytee-plugin)
+- Enable release (KayTee config)
+- Fix [19](https://github.com/davidsowerby/changelog/issues/19) KayTee plugin applied
+- Fix [18](https://github.com/davidsowerby/changelog/issues/18) Updated GitPlus
+- Kotlin to 1.1.3-2
+
+
+## Issues closed
+
+### Fixes
+- [20](https://github.com/davidsowerby/changelog/issues/20) Handle invalid issue references
+ 
+
+### Tasks
+- [18](https://github.com/davidsowerby/changelog/issues/18) Update gitplus uk.q3c.build:gitplus:0.29.2.0.d9c80c8
+- [19](https://github.com/davidsowerby/changelog/issues/19) Apply KayTee plugin
+ 
+
+
+## Detail
+
+Fix [20](https://github.com/davidsowerby/changelog/issues/20) Updated GitPlus to 0.29.3.0.222ca19, which caused issue by throwing AssertionError not an exception
+
+
+---
+
+update kaytee plugin to 0.15.2.0.  Removed redundant plugins (already provided by kaytee-plugin)
+
+
+---
+
+Enable release (KayTee config)
+
+
+---
+
+Fix [19](https://github.com/davidsowerby/changelog/issues/19) KayTee plugin applied
+
+
+---
+
+Fix [18](https://github.com/davidsowerby/changelog/issues/18) Updated GitPlus
+
+
+---
+
+Kotlin to 1.1.3-2
+
+
+---
+---
+
 # [0.4.20.0](https://github.com/davidsowerby/changelog/tree/0.4.20.0) (2017-06-26)
 
 ## Summary
