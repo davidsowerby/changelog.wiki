@@ -2,6 +2,31 @@
 # Change Log for changelog
 
 
+# [0.5.3.0](https://github.com/davidsowerby/changelog/tree/0.5.3.0) (2017-09-08)
+
+## Summary
+
+- Fix [22](https://github.com/davidsowerby/changelog/issues/22) Removed unnecessary Jackson dependencies,  updated GitPlus & some other dependencies
+
+
+## Issues closed
+
+### Quality
+- [22](https://github.com/davidsowerby/changelog/issues/22) Jackson annotations unnecessary in build.gradle
+ 
+
+
+## Detail
+
+Fix [22](https://github.com/davidsowerby/changelog/issues/22) Removed unnecessary Jackson dependencies,  updated GitPlus & some other dependencies
+
+GitPlus directed to use gradle.properties for API tokens etc
+Gradle wrapper updated
+
+
+---
+---
+
 # [0.5.2.0.1ec1c87](https://github.com/davidsowerby/changelog/tree/0.5.2.0.1ec1c87) (2017-07-24)
 
 ## Summary
