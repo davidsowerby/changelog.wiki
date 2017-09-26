@@ -2,32 +2,20 @@
 # Change Log for changelog
 
 
-# [0.7.0.0](https://github.com/davidsowerby/changelog/tree/develop) (2017-09-26)
+# [current build](https://github.com/davidsowerby/changelog/tree/) (2017-09-26)
 
 ## Summary
 
-- Fix [26](https://github.com/davidsowerby/changelog/issues/26) and Fix [24](https://github.com/davidsowerby/changelog/issues/24) Renamed configuration.outputFileSpec to outputDirectorySpec, config.branch is now a String, correct branch used for reading commits
-- Fix [1](https://github.com/davidsowerby/changelog/issues/1) API calls reduced by storing issue data with the generated changelog.  Trial reduce generation from 86s to 12s
+- Fix #26 and Fix #24 Renamed configuration.outputFileSpec to outputDirectorySpec, config.branch is now a String, correct branch used for reading commits
+- Fix #1 API calls reduced by storing issue data with the generated changelog.  Trial reduce generation from 86s to 12s
 
 
 ## Issues closed
-
-### Fixes
-- [24](https://github.com/davidsowerby/changelog/issues/24) Extract commits always uses 'develop' branch
- 
-
-### Quality
-- [26](https://github.com/davidsowerby/changelog/issues/26) config.outputFileSpec should be outputFileDir
- 
-
-### Enhancements
-- [1](https://github.com/davidsowerby/changelog/issues/1) reduce API calls
- 
-
+   None
 
 ## Detail
 
-Fix [26](https://github.com/davidsowerby/changelog/issues/26) and Fix [24](https://github.com/davidsowerby/changelog/issues/24) Renamed configuration.outputFileSpec to outputDirectorySpec, config.branch is now a String, correct branch used for reading commits
+Fix #26 and Fix #24 Renamed configuration.outputFileSpec to outputDirectorySpec, config.branch is now a String, correct branch used for reading commits
 
 A remote branch is checked out if needed for commits, and not already present locally
 Build quality gate enabled with thresholds deliberately set to fail
@@ -35,7 +23,7 @@ Build quality gate enabled with thresholds deliberately set to fail
 
 ---
 
-Fix [1](https://github.com/davidsowerby/changelog/issues/1) API calls reduced by storing issue data with the generated changelog.  Trial reduce generation from 86s to 12s
+Fix #1 API calls reduced by storing issue data with the generated changelog.  Trial reduce generation from 86s to 12s
 
 IssueRecords added.  Calls remote API only when issue not recorded locally.  Loads and saves issue data from/to file alongside the changelog. Configuration amended to allow disabling of this feature
 FileLocator added. Separation of concerns
@@ -48,7 +36,7 @@ FileLocator added. Separation of concerns
 
 ## Summary
 
-- See [21](https://github.com/davidsowerby/changelog/issues/21) All File type fields marked as @Transient and @JsonIgnore - these are context sensitive. GitPlus to 0.31.0.0 as it does the same
+- See #21 All File type fields marked as @Transient and @JsonIgnore - these are context sensitive. GitPlus to 0.31.0.0 as it does the same
 
 
 ## Issues closed
@@ -56,7 +44,7 @@ FileLocator added. Separation of concerns
 
 ## Detail
 
-See [21](https://github.com/davidsowerby/changelog/issues/21) All File type fields marked as @Transient and @JsonIgnore - these are context sensitive. GitPlus to 0.31.0.0 as it does the same
+See #21 All File type fields marked as @Transient and @JsonIgnore - these are context sensitive. GitPlus to 0.31.0.0 as it does the same
 
 
 ---
@@ -66,19 +54,15 @@ See [21](https://github.com/davidsowerby/changelog/issues/21) All File type fiel
 
 ## Summary
 
-- Fix [22](https://github.com/davidsowerby/changelog/issues/22) Removed unnecessary Jackson dependencies,  updated GitPlus & some other dependencies
+- Fix #22 Removed unnecessary Jackson dependencies,  updated GitPlus & some other dependencies
 
 
 ## Issues closed
-
-### Quality
-- [22](https://github.com/davidsowerby/changelog/issues/22) Jackson annotations unnecessary in build.gradle
- 
-
+   None
 
 ## Detail
 
-Fix [22](https://github.com/davidsowerby/changelog/issues/22) Removed unnecessary Jackson dependencies,  updated GitPlus & some other dependencies
+Fix #22 Removed unnecessary Jackson dependencies,  updated GitPlus & some other dependencies
 
 GitPlus directed to use gradle.properties for API tokens etc
 Gradle wrapper updated
@@ -91,29 +75,20 @@ Gradle wrapper updated
 
 ## Summary
 
-- Fix [20](https://github.com/davidsowerby/changelog/issues/20) Updated GitPlus to 0.29.3.0.222ca19, which caused issue by throwing AssertionError not an exception
+- Fix #20 Updated GitPlus to 0.29.3.0.222ca19, which caused issue by throwing AssertionError not an exception
 - update kaytee plugin to 0.15.2.0.  Removed redundant plugins (already provided by kaytee-plugin)
 - Enable release (KayTee config)
-- Fix [19](https://github.com/davidsowerby/changelog/issues/19) KayTee plugin applied
-- Fix [18](https://github.com/davidsowerby/changelog/issues/18) Updated GitPlus
+- Fix #19 KayTee plugin applied
+- Fix #18 Updated GitPlus
 - Kotlin to 1.1.3-2
 
 
 ## Issues closed
-
-### Fixes
-- [20](https://github.com/davidsowerby/changelog/issues/20) Handle invalid issue references
- 
-
-### Tasks
-- [18](https://github.com/davidsowerby/changelog/issues/18) Update gitplus uk.q3c.build:gitplus:0.29.2.0.d9c80c8
-- [19](https://github.com/davidsowerby/changelog/issues/19) Apply KayTee plugin
- 
-
+   None
 
 ## Detail
 
-Fix [20](https://github.com/davidsowerby/changelog/issues/20) Updated GitPlus to 0.29.3.0.222ca19, which caused issue by throwing AssertionError not an exception
+Fix #20 Updated GitPlus to 0.29.3.0.222ca19, which caused issue by throwing AssertionError not an exception
 
 
 ---
@@ -128,12 +103,12 @@ Enable release (KayTee config)
 
 ---
 
-Fix [19](https://github.com/davidsowerby/changelog/issues/19) KayTee plugin applied
+Fix #19 KayTee plugin applied
 
 
 ---
 
-Fix [18](https://github.com/davidsowerby/changelog/issues/18) Updated GitPlus
+Fix #18 Updated GitPlus
 
 
 ---
@@ -308,6 +283,256 @@ GitPlus settings changed for generation to wiki.  Clone wiki if used, pull if cl
 
 Update gitplus to 0.24.5.80
 
+
+---
+---
+
+# [0.4.5.25](https://github.com/davidsowerby/changelog/tree/0.4.5.25) (2017-05-16)
+
+## Summary
+
+- Fix #17 Current build references the branch
+- reversed earlier change, made configuration a val property of ChangeLog
+- Updated to uk.q3c.build:gitplus:0.24.4.79
+- Exposed configuration in ChangeLog
+- Update to uk.q3c.build:gitplus:0.24.3.78
+- Fix #16 @JsonIgnore on object properties within configuration
+- Update GitPlus to 0.24.1.76
+- Fix #15 lateinit properties in configuration replaced wtih default values
+- GitPlus to 0.24.0.75
+- cleaned gitignore
+- Kotlin updated to 1.1.2-2
+- ChangeLog has configuration as var, not val.  ChangeLogConfiguration is data class
+- Updated Kotlin, cleaned up .gitignore
+
+
+## Issues closed
+   None
+
+## Detail
+
+Fix #17 Current build references the branch
+
+
+---
+
+reversed earlier change, made configuration a val property of ChangeLog
+
+Kotlin does not recognise delegation correctly if it is changed after construction.  The configuration instance must therefore remain the same.  ChangeLogConfiguration.copyFrom(other) enables update from another ChangeLogConfiguration instance
+
+
+---
+
+Updated to uk.q3c.build:gitplus:0.24.4.79
+
+
+---
+
+Exposed configuration in ChangeLog
+
+
+---
+
+Update to uk.q3c.build:gitplus:0.24.3.78
+
+
+---
+
+Fix #16 @JsonIgnore on object properties within configuration
+
+Kept to simply ignoring object properties.  There seems to be no value in providing object reconstruction, as only the property values are useful outside of Gradle
+
+
+---
+
+Update GitPlus to 0.24.1.76
+
+
+---
+
+Fix #15 lateinit properties in configuration replaced wtih default values
+
+
+---
+
+GitPlus to 0.24.0.75
+
+
+---
+
+cleaned gitignore
+
+
+---
+
+Kotlin updated to 1.1.2-2
+
+
+---
+
+ChangeLog has configuration as var, not val.  ChangeLogConfiguration is data class
+
+
+---
+
+Updated Kotlin, cleaned up .gitignore
+
+
+---
+---
+
+# [0.3.1.12](https://github.com/davidsowerby/changelog/tree/0.3.1.12) (2016-12-30)
+
+## Summary
+
+- Publishing config added to build,gradle
+
+
+## Issues closed
+   None
+
+## Detail
+
+Publishing config added to build,gradle
+
+
+---
+---
+
+# [0.3.1.11](https://github.com/davidsowerby/changelog/tree/0.3.1.11) (2016-12-24)
+
+## Summary
+
+- updated to latest version of GitPlus - tests modified for GitPlus API changes
+- Documentation corrections
+- Fix #10 Docs explain API Keys
+
+
+## Issues closed
+   None
+
+## Detail
+
+updated to latest version of GitPlus - tests modified for GitPlus API changes
+automatically make wiki active if output target is the wiki
+kotlin version updated
+
+
+---
+
+Documentation corrections
+
+
+---
+
+Fix #10 Docs explain API Keys
+
+
+---
+---
+
+# [0.3.0.9](https://github.com/davidsowerby/changelog/tree/0.3.0.9) (2016-11-30)
+
+## Summary
+
+- Fix #6 ChangeLogFactory added
+- Fix #9 Tidied up documentation
+
+
+## Issues closed
+   None
+
+## Detail
+
+Fix #6 ChangeLogFactory added
+
+`ChangeLogFactory.getInstance()` to enable instantiation without Guice
+
+
+---
+
+Fix #9 Tidied up documentation
+
+
+---
+---
+
+# [0.2.0.7](https://github.com/davidsowerby/changelog/tree/0.2.0.7) (2016-11-29)
+
+## Summary
+
+- Fix #5 current build tag name is a property
+
+
+## Issues closed
+   None
+
+## Detail
+
+Fix #5 current build tag name is a property
+
+`currentBuildTagName`
+
+
+---
+---
+
+# [0.1.0.6](https://github.com/davidsowerby/changelog/tree/0.1.0.6) (2016-11-29)
+
+## Summary
+
+- Fix #4 Documentation added
+
+
+## Issues closed
+   None
+
+## Detail
+
+Fix #4 Documentation added
+
+Git clean removed from test as this will always fail until changes committed
+Tests corrected for earlier changes to configuration
+
+
+---
+---
+
+# [0.1.0.5](https://github.com/davidsowerby/changelog/tree/0.1.0.5) (2016-11-28)
+
+## Summary
+
+- Test modified to look at Git status
+- First functional commit
+- VersionHistoryBuilder and VersionRecord fully functional and tested
+- Initial commit
+
+
+## Issues closed
+   None
+
+## Detail
+
+Test modified to look at Git status
+
+Trying to get Git to ignore content of .idea folder
+
+
+---
+
+First functional commit
+
+Core functionality working after redesign, and conversion to Kotlin
+
+
+---
+
+VersionHistoryBuilder and VersionRecord fully functional and tested
+
+
+---
+
+Initial commit
 
 ---
 ---
